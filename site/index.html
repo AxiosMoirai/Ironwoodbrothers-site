@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ironwood Brothers — Rooted in Faith</title>
+  <meta name="description" content="Ironwood Brothers: a Christ-centered brotherhood for men." />
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="overrides.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="../Resources/images/logo-text-only.jpg" alt="Ironwood Brothers" class="brand-logo">
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#about">About</a>
+        <a href="#brotherhood">Brotherhood</a>
+        <a href="#events">Events</a>
+        <a href="#resources">Resources</a>
+        <a href="#join" class="cta">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: url('../Resources/images/hero-ai-generated.jpg');">
+      <div class="overlay"></div>
+      <div class="hero-inner container">
+        <h1>ROOTED IN FAITH.<br>FORGED IN BROTHERHOOD.</h1>
+        <p class="lead">A Christ-centered brotherhood where men are known, challenged, and strengthened in biblical truth.</p>
+        <p class="hero-ctas"><a class="btn primary" href="#contact">Join the Brotherhood</a> <a class="btn" href="#about">Learn More</a></p>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <div class="split">
+        <div>
+          <h2>Why Ironwood?</h2>
+          <p>We exist to form authentic, Christ-centered brotherhoods for men—places to show up, be real, grow strong, and lead well. The world tells men to stand alone; we build real community that sharpens and sustains men in faith.</p>
+        </div>
+        <div class="about-image"><img src="../Resources/images/ironwood-logo.png" alt="Ironwood Brothers logo"></div>
+      </div>
+    </section>
+
+    <section id="values" class="container section values">
+      <div class="values-header">
+        <hr class="rule"><h2>CORE VALUES</h2><hr class="rule">
+      </div>
+      <div class="cards">
+        <article class="card"><img class="card-img" src="../Resources/images/rooted-in-christ.png" alt="Rooted in Christ"></article>
+        <article class="card"><img class="card-img" src="../Resources/images/forged-in-brotherhood.png" alt="Forged in Brotherhood"></article>
+        <article class="card"><img class="card-img" src="../Resources/images/committed-to-growth.png" alt="Committed to Growth"></article>
+        <article class="card"><img class="card-img" src="../Resources/images/Called-to-Lead.png" alt="Called to Lead"></article>
+        <article class="card"><img class="card-img" src="../Resources/images/invested-in-community.png" alt="Invested in Community"></article>
+      </div>
+    </section>
+
+    <section id="what" class="container section">
+      <h2>What We Do</h2>
+      <div class="what-grid">
+        <div class="what-card"><h3>Gather</h3><p>Intentional spaces to build trust and strengthen our resolve.</p></div>
+        <div class="what-card"><h3>Grow</h3><p>Deep biblical study and honest accountability for spiritual maturity.</p></div>
+        <div class="what-card"><h3>Lead</h3><p>Stepping into our calling to guide our households and communities.</p></div>
+        <div class="what-card"><h3>Serve</h3><p>Investing time and strength into the local church and community.</p></div>
+      </div>
+    </section>
+
+    <section id="leadership" class="container section leadership">
+      <h2>Leadership</h2>
+      <div class="leaders">
+        <div class="leader"><img src="../Resources/images/monogram.png" alt="Leader"><h4>Dave Ritter</h4><p>Founder &amp; Lead</p></div>
+        <div class="leader"><img src="../Resources/images/monogram-no-text-(cropped).jpg" alt="Leader"><h4>Leadership Team</h4><p>Servant leaders committed to mission and stewardship.</p></div>
+      </div>
+    </section>
+
+    <section id="events" class="container section">
+      <h2>Upcoming Events</h2>
+      <div class="events-grid">
+        <article class="event">
+          <h3>Monthly Gathering</h3>
+          <p>First Tuesday — Community time, study, and accountability.</p>
+        </article>
+        <article class="event">
+          <h3>Fall Retreat</h3>
+          <p>Weekend retreat focused on discipleship and leadership formation.</p>
+        </article>
+      </div>
+      <p class="muted">For event registration and details, contact the team.</p>
+    </section>
+
+    <section id="contact" class="container section contact">
+      <h2>Contact / Join</h2>
+      <p>Ready to get connected? Fill out this quick form and we'll follow up.</p>
+      <form id="contactForm" class="contact-form">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <div><button class="btn primary" type="submit">Send Message</button> <a class="btn" href="mailto:hello@ironwoodbrothers.example">Or email us</a></div>
+      </form>
+      <p class="muted">(Form submission currently opens your email client; I can wire a Formspree/Netlify form next.)</p>
+    </section>
+  </main>
+
+    <section id="palette" class="container section">
+      <h2>Color Palette</h2>
+      <p class="lead">Design tokens for the site — use CSS variables or the JS palette available on <code>window.IronwoodPalette</code>.</p>
+      <div class="palette">
+        <div class="swatch"><div class="color" style="background:var(--accent)"></div><div class="label">Accent <span class="hex" data-var="--accent">var(--accent)</span></div></div>
+        <div class="swatch"><div class="color" style="background:var(--accent-2)"></div><div class="label">Accent 2 <span class="hex" data-var="--accent-2">var(--accent-2)</span></div></div>
+        <div class="swatch"><div class="color" style="background:var(--primary)"></div><div class="label">Primary <span class="hex" data-var="--primary">var(--primary)</span></div></div>
+        <div class="swatch"><div class="color" style="background:var(--text)"></div><div class="label">Text <span class="hex" data-var="--text">var(--text)</span></div></div>
+        <div class="swatch"><div class="color" style="background:var(--muted)"></div><div class="label">Muted <span class="hex" data-var="--muted">var(--muted)</span></div></div>
+        <div class="swatch"><div class="color" style="background:var(--bg)"></div><div class="label">Background <span class="hex" data-var="--bg">var(--bg)</span></div></div>
+        <div class="swatch"><div class="color" style="background:var(--card)"></div><div class="label">Card <span class="hex" data-var="--card">var(--card)</span></div></div>
+        <div class="swatch"><div class="color" style="background:var(--success)"></div><div class="label">Success <span class="hex" data-var="--success">var(--success)</span></div></div>
+        <div class="swatch"><div class="color" style="background:var(--warning)"></div><div class="label">Warning <span class="hex" data-var="--warning">var(--warning)</span></div></div>
+        <div class="swatch"><div class="color" style="background:var(--danger)"></div><div class="label">Danger <span class="hex" data-var="--danger">var(--danger)</span></div></div>
+      </div>
+    </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Ironwood Brothers — Rooted in Faith. Forged in Brotherhood.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+

@@ -1,0 +1,105 @@
+:root{
+  /* Core tokens */
+  --bg: #0f1113;
+  --card: #0f1720;
+  --text: #e6e6e6;
+  --muted: #bfc4c8;
+  --container: 1100px;
+
+  /* Brand & accents */
+  /* Palette extracted from design board image */
+  --palette-1: #111111;
+  --palette-2: #1c1c1c;
+  --palette-3: #3a4636;
+  --palette-4: #cbb78a;
+  --palette-5: #e67e22;
+
+  --primary: var(--palette-5); /* primary brand (used for buttons) */
+  --accent: var(--primary);
+  --accent-2: var(--palette-3); /* secondary (olive) */
+
+  /* Semantic */
+  --success: #3bb273;
+  --warning: #e09b3b;
+  --danger:  #d64545;
+
+  /* Neutrals */
+  --neutral-1: #0b0c0d;
+  --neutral-2: #14181b;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;line-height:1.45;color:var(--text);background:linear-gradient(180deg,#0b0c0d 0%, #0f1113 100%);}
+.container{max-width:var(--container);margin:0 auto;padding:2rem;}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{color:var(--text);text-decoration:none;font-weight:700;font-size:1.1rem}
+.site-nav{display:flex;gap:1rem;align-items:center}
+.site-nav a{color:var(--muted);text-decoration:none;padding:.35rem .6rem;border-radius:6px}
+.site-nav a.cta{background:var(--accent);color:#fff}
+.nav-toggle{display:none;background:transparent;border:0;color:var(--text);font-size:1.4rem}
+.hero{padding:6rem 0;background-image:linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.35));text-align:center}
+.hero-inner h1{font-size:2rem;letter-spacing:1px;margin:0 0 1rem}
+.lead{color:var(--muted);max-width:55ch;margin:0 auto 1.5rem}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:6px;text-decoration:none;color:var(--text);background:transparent;border:1px solid rgba(255,255,255,.06)}
+.btn.primary{background:var(--accent);border:none;color:#fff}
+.section{padding:3rem 0}
+.values .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;align-items:start}
+.card{background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));padding:0;border-radius:8px;overflow:visible}
+.site-footer{padding:2rem 0;text-align:center;color:var(--muted);border-top:1px solid rgba(255,255,255,.03);margin-top:3rem}
+@media (max-width:800px){
+  .nav-toggle{display:block}
+  .site-nav{position:absolute;right:1rem;top:64px;background:#071018;padding:1rem;border-radius:8px;flex-direction:column;display:none}
+  .site-nav.show{display:flex}
+  .hero-inner h1{font-size:1.5rem}
+  .container{padding:1rem}
+}
+
+/* New landing styles */
+.hero{background-size:cover;background-position:center;position:relative}
+.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(3,6,8,.55), rgba(0,0,0,.45));}
+.hero-inner{position:relative;z-index:2;padding:6rem 0}
+.split{display:flex;gap:2rem;align-items:center}
+.split .about-image img{max-width:320px;width:100%;height:auto;border-radius:8px}
+.cards .card img{display:block;width:100%;height:auto;max-height:none}\n\n/* Ensure images are not cropped by parent containers */\n.values .cards, .values .cards .card {align-items: start}
+.what-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.what-card{background:rgba(255,255,255,.02);padding:1rem;border-radius:8px;text-align:center}
+.leaders{display:flex;gap:1rem;flex-wrap:wrap}
+.leader{background:rgba(255,255,255,.02);padding:1rem;border-radius:8px;flex:1;min-width:180px;text-align:center}
+.leader img{max-width:120px;border-radius:6px}
+.events-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.event{background:rgba(255,255,255,.02);padding:1rem;border-radius:8px}
+.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:700px}
+.contact-form label{display:block}
+.contact-form input,.contact-form textarea{width:100%;padding:.5rem;border-radius:6px;border:1px solid rgba(255,255,255,.06);background:transparent;color:var(--text)}
+.contact-form div{grid-column:1/-1}
+.muted{color:var(--muted);margin-top:.5rem}
+
+@media (max-width:800px){
+  .split{flex-direction:column}
+  .contact-form{grid-template-columns:1fr}
+}
+
+/* Color palette utilities */
+.palette{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1rem;margin-top:1rem;align-items:start}
+.swatch{border-radius:8px;overflow:hidden;background:linear-gradient(180deg, rgba(255,255,255,.01), rgba(255,255,255,.02));box-shadow:0 1px 0 rgba(0,0,0,.35)}
+.swatch .color{height:64px}
+.swatch .label{padding:.5rem .75rem;font-size:.9rem;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+.swatch .hex{font-family:monospace;font-size:.85rem;color:var(--text)}
+
+
+
+
+/* Override: ensure card images display full intrinsic height (no cropping) */
+.values .cards .card{overflow:visible}
+.values .cards .card img{width:100%;height:auto;max-height:none;object-fit:unset}
+
+
+
+/* Try: make grid rows size to content */
+.values .cards{grid-auto-rows:min-content}
+
+
+/* Fallback: use flex layout so cards can have independent heights */
+.values .cards{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start}
+.values .cards .card{flex:0 1 240px;width:240px}
+.values .cards .card img{width:100%;height:auto}
+

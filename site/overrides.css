@@ -1,0 +1,36 @@
+/* Overrides to ensure card images keep intrinsic height (no cropping) */
+.values .cards{display:flex;flex-wrap:nowrap;gap:1rem;align-items:stretch;justify-content:space-between;overflow:visible;padding:1rem 0}
+/* Calculate width so five cards fit exactly in one row (subtract total gap: 4rem) */
+.values .cards .card{flex:0 0 calc((100% - 4rem)/5);width:calc((100% - 4rem)/5);background:transparent;border-radius:6px}
+.values .cards .card .card-img{width:100%;height:auto;display:block;border-radius:8px}
+
+/* Core values design rebuild */
+.values{background:linear-gradient(180deg,#070707 0%, #0b0b0b 100%);padding:3.5rem 2rem;border-radius:4px}
+.values-header{display:flex;align-items:center;gap:1rem;justify-content:center;margin-bottom:1.25rem}
+.values-header h2{margin:0;color:#c9b58a;letter-spacing:2px;font-size:1.05rem}
+.values-header .rule{flex:1;border:0;height:1px;background:linear-gradient(90deg, transparent, rgba(200,183,138,.35), transparent)}
+.values .cards{gap:1.25rem}
+.values .card{background:transparent;box-shadow:0 6px 18px rgba(0,0,0,.6);border-radius:8px;overflow:visible;display:flex;flex-direction:column;align-items:stretch}
+.card-plate{display:none}
+.card-content{display:none}
+
+/* Ensure images are not cropped and scale to card width */
+.card-img{object-fit:contain}
+
+@media (max-width:900px){
+	.values .cards{justify-content:flex-start}
+	.values .cards .card{flex:0 0 45%;width:45%}
+}
+
+@media (max-width:520px){
+	.values .cards{flex-direction:column;align-items:stretch}
+	.values .cards .card{width:100%}
+}
+
+/* Header logo sizing */
+.brand{display:inline-block}
+.brand-logo{height:44px;width:auto;display:block}
+
+@media (max-width:520px){
+  .brand-logo{height:36px}
+}
